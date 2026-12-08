@@ -1,0 +1,42 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#f4f4f4;
+}
+
+.hero{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+h1{
+    margin-bottom:15px;
+}
+
+p{
+    margin-bottom:25px;
+}
+
+#ctaBtn{
+    padding:14px 28px;
+    border:none;
+    border-radius:8px;
+    background:#00aaff;
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+    transition:transform 0.4s ease;
+}
+
+#ctaBtn:hover{
+    transform:scale(1.2) rotate(-8deg);
+}
